@@ -372,15 +372,141 @@
     
 // }
 
+// ******************logical Operators*******************
+// OR********
 
+// console.log( true || false );
+// console.log( false || true );
+// console.log( true || true );
+// console.log( false|| false );
 
-        
+// let hour  = 10;
+// let isWeekend = true;
+// if (hour < 10 || hour > 18 || isWeekend){
+//     console.log("this is closed");
     
+// }
 
+// let a = 5;
+// let b = 10;
+// if(a < 8 || b < 5){
+//     console.log("these condition is true ok");
+// }
 
+// ******************NOT*
+// let isRaining = false;
+// if (!isRaining){
+//     console.log("good work");
+    
+// }
 
+// questoin:****************
 
+// let x = 5;
+// let y = 10;
 
+// if (x < 10 && y > 5 || x == 5) {
+//     console.log("Condition passed");
+// }
+
+// let a = true;
+// let b = false;
+
+// if (!(a && b)) {
+//     console.log("At least one is false");
+// }
+
+// let rain = false;
+// let umbrella = false;
+
+// if (!rain || umbrella) {
+//     console.log("Go for a walk");
+// }
+
+// let isHot = true;
+// let isCool = false;
+
+// if (isHot && !isCool || false) {
+//     console.log("It’s summer time");
+// }
+     
+// let p = 3;
+// let q = 4;
+
+// if (!(p > 2 || q < 4) && (q == 4)) {
+//     console.log("Condition true");
+// } else {
+//     console.log("Condition false");
+// }
+
+// let x = true;
+// let y = false;
+// if( x || !y && x){
+//     console.log("logic-A");
+    
+// }else{
+//     console.log("logic-B"); 
+// }
+    
+// let rain = true; 
+// let umbrella = false;
+// if(!rain && !umbrella || umbrella){
+//     console.log("good");
+    
+// }else{
+//     console.log("bad");
+    
+// }
+
+// let a = false;
+// let b = true;
+// if(!(a || b) && b){
+//     console.log("both false");
+    
+// }else{
+//     console.log("true");
+    
+// }
+
+// let sun = false;
+// let clouds = true;
+
+// if (!(sun || !clouds)) {
+//     console.log("Dark day");
+// } else {
+//     console.log("Some light");
+// }
+
+// let t = true;
+// let f = false;
+
+// if (!t || !(f || t)) {
+//     console.log("Confused");
+// } else {
+//     console.log("Clear");
+// }
+
+// *********NULlish coaleshing***
+//  let user; 
+//  console.log(user ?? "anonymous");
+  
+// let a;
+// console.log(a ?? "work");
+//  let rozy;
+//  console.log( "rozy"?? "bbu");
+ 
+// *******************while************.
+// let b = 0;
+// while(b < 5){
+//     console.log(b);
+//     b++;
+// }
+
+// let  i = 3;
+// while(i){
+//     console.log(i);
+//     i--; 
+// }
 
 
 
